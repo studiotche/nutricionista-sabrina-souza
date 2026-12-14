@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://studiotche.github.io/nutricionista-sabrina-souza/sitemap-index.xml

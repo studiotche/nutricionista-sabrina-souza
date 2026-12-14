@@ -88,7 +88,7 @@ export const site = {
     about: "Nutricionista Sabrina Souza sorrindo, de blusa coral, com plantas e estante ao fundo",
     consultorio:
       "Consultório da nutricionista Sabrina Souza em Parobé, com mesa branca, notebook, flores, cadeira e balança de bioimpedância",
-    atendimento: "Mesa do consultório da nutricionista Sabrina Souza com um vaso de flores cor-de-rosa e brancas",
+    atendimento: "Mão da nutricionista Sabrina Souza escrevendo no receituário com o nome dela, sobre a mesa do consultório",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-sabrina-souza.svg",
@@ -99,7 +99,7 @@ export const site = {
     processBg: "/assets/images/fundo-folhas-sabrina-souza.webp",
     favicon: "/assets/images/favicon-sabrina-souza.webp",
     consultorio: "/assets/images/consultorio-sabrina-souza.webp",
-    atendimento: "/assets/images/mesa-sabrina-souza.webp",
+    atendimento: "/assets/images/atendimento-sabrina-souza.webp",
   },
 } as const;
 

@@ -33,7 +33,7 @@ Em `public/assets/images/`, todas em WebP:
 | Prévia de link (Open Graph) | `og-sabrina-souza.webp` | 1200×630 | Hero + logo |
 | Sobre a profissional | `sobre-sabrina-souza.webp` | 920×1200 | Foto de perfil circular |
 | Consultório | `consultorio-sabrina-souza.webp` | 1160×760 | Google |
-| Mesa com flores | `mesa-sabrina-souza.webp` | 1160×760 | Google |
+| Atendimento | `atendimento-sabrina-souza.webp` | 1160×760 | Ela escrevendo no receituário, enviada pelo estúdio |
 | Favicon | `favicon-sabrina-souza.webp` | 256×256 | Monograma do logo |
 
 ## Pendências antes da publicação definitiva

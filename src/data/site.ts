@@ -84,7 +84,7 @@ export const site = {
     "Nota 5,0 em 24 avaliações no Google",
   ],
   alts: {
-    hero: "Nutricionista Sabrina Souza, de blusa branca, sorrindo com a mão no rosto em um ambiente acolhedor",
+    hero: "Nutricionista Sabrina Souza, de regata branca e batom vermelho, sorrindo com a mão no rosto diante de uma parede creme",
     about: "Nutricionista Sabrina Souza sorrindo, de blusa coral, com plantas e estante ao fundo",
     consultorio:
       "Consultório da nutricionista Sabrina Souza em Parobé, com mesa branca, notebook, flores, cadeira e balança de bioimpedância",

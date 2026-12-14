@@ -25,36 +25,36 @@
 }
 
 :root {
-  /* Identidade visual Sabrina Souza (foto de perfil do Google e do Instagram @nutri_sabrinasouza): o azul do arco
-     (#4B86D0; #2F67AE nos botões e destaques, para ter contraste), o cinza-lilás do segundo arco (#C3C9D6) e o coral
-     da blusa dela (#E85A35) nos detalhes, sobre um fundo branco-azulado. Azul-marinho (#1F3F6C) nos blocos escuros. */
-  --ink: #1E2330;
-  --muted: #5C6270;
-  --cream: #EAEEF5;
-  --paper: #F6F8FB;
-  --papper: #F6F8FB;
-  --sage: #2F67AE;
-  --sage-dark: #1F3F6C;
-  --sage-tint: #E8EFF9;
-  --btn-rose: #2F67AE;
-  --btn-rose-hover: #B8401F;
-  --terracotta: #2F67AE;
-  --terracotta-deep: #1F3F6C;
-  --terracotta-light: #BFD3EE;
-  /* Números da faixa de diferenciais, sobre o azul-marinho. */
-  --gold: #F4B59E;
-  /* Coral dos detalhes: etiquetas das seções, setas, ícones do FAQ, hover dos botões e marcadores. */
-  --pink: #B8401F;
-  --pink-light: #F4B59E;
-  --coral: #F4B59E;
-  --line: rgba(47, 103, 174, 0.16);
-  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): azul-marinho. */
-  --block: #1F3F6C;
+  /* Identidade visual Sabrina Souza, ajustada à foto do hero: fundos no nude quente da parede (#FAF4EF e #F2E6DC),
+     terracota (#9A4A35) nos botões e destaques, o vermelho do batom (#A3302A) nas etiquetas e detalhes, o pêssego da
+     luminária (#EFC9A8) sobre o escuro e o café do cabelo (#3B2C24) nos blocos escuros. */
+  --ink: #2B221D;
+  --muted: #6A5D55;
+  --cream: #F2E6DC;
+  --paper: #FAF4EF;
+  --papper: #FAF4EF;
+  --sage: #9A4A35;
+  --sage-dark: #7A3A28;
+  --sage-tint: #F6EAE1;
+  --btn-rose: #9A4A35;
+  --btn-rose-hover: #7A3A28;
+  --terracotta: #9A4A35;
+  --terracotta-deep: #7A3A28;
+  --terracotta-light: #EFC9A8;
+  /* Números da faixa de diferenciais, sobre o café. */
+  --gold: #EFC9A8;
+  /* Vermelho do batom nos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
+  --pink: #A3302A;
+  --pink-light: #EFC9A8;
+  --coral: #EFC9A8;
+  --line: rgba(154, 74, 53, 0.16);
+  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o café do cabelo. */
+  --block: #3B2C24;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --display: var(--sans);
-  --shadow: 0 24px 70px rgba(30, 35, 48, 0.10);
+  --shadow: 0 24px 70px rgba(43, 34, 29, 0.10);
 }
 
 * {
@@ -221,7 +221,7 @@ a {
   display: flex;
   align-items: center;
   gap: 24px;
-  color: #1E2330;
+  color: #2B221D;
   font-size: .88rem;
   font-weight: 600;
 }
@@ -264,8 +264,8 @@ a {
 }
 
 .hamburger:hover {
-  background: rgba(30, 35, 48, .04);
-  border-color: rgba(30, 35, 48, .3);
+  background: rgba(43, 34, 29, .04);
+  border-color: rgba(43, 34, 29, .3);
 }
 
 .hamburger:active {
@@ -315,7 +315,7 @@ a {
 .button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(47, 103, 174, .5);
+  outline: 3px solid rgba(154, 74, 53, .5);
   outline-offset: 4px;
 }
 
@@ -343,7 +343,7 @@ summary:focus-visible {
   justify-content: center;
   text-align: center;
   color: var(--sage-dark);
-  border-bottom: 1px solid rgba(47, 103, 174, .4);
+  border-bottom: 1px solid rgba(154, 74, 53, .4);
   padding-block: 6px;
   font-weight: 600;
   transition: color .28s ease, border-color .28s ease, gap .3s cubic-bezier(.22, .61, .36, 1);
@@ -500,12 +500,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Coral claro (#F4B59E) sobre o azul-marinho (#1F3F6C): contraste ~6:1 (AA). */
+  /* Pêssego (#EFC9A8) sobre o café (#3B2C24): contraste ~8,6:1 (AAA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Branco-azulado (#EAEEF5) sobre o azul-marinho (#1F3F6C): contraste ~9:1 (AAA). */
+  /* Nude (#F2E6DC) sobre o café (#3B2C24): contraste ~10,9:1 (AAA). */
   color: var(--cream);
 }
 
@@ -521,7 +521,7 @@ summary:focus-visible {
 .lead {
   max-width: 520px;
   margin: 26px 0 32px;
-  color: #1E2330;
+  color: #2B221D;
   font-size: clamp(1.02rem, 1.35vw, 1.16rem);
   line-height: 1.72;
 }
@@ -557,7 +557,7 @@ summary:focus-visible {
   height: 8px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 5px rgba(47, 103, 174, .2);
+  box-shadow: 0 0 0 5px rgba(154, 74, 53, .2);
 }
 
 .image-frame {
@@ -579,7 +579,7 @@ summary:focus-visible {
   bottom: 104px;
   min-width: 220px;
   background: var(--paper);
-  box-shadow: 0 16px 45px rgba(30, 35, 48, .14);
+  box-shadow: 0 16px 45px rgba(43, 34, 29, .14);
   padding: 20px 23px;
   border-left: 4px solid var(--terracotta);
   border-radius: 4px;
@@ -815,7 +815,7 @@ summary:focus-visible {
   display: flex;
   flex-direction: column;
   padding: 32px 34px 30px;
-  border: 1px solid rgba(30, 35, 48, .11);
+  border: 1px solid rgba(43, 34, 29, .11);
   border-radius: 4px;
   background: var(--paper);
 }
@@ -1016,7 +1016,7 @@ summary:focus-visible {
 }
 
 .google-rating:hover {
-  border-color: rgba(30, 35, 48, .3);
+  border-color: rgba(43, 34, 29, .3);
   background: #fff;
   transform: translateY(-2px);
 }
@@ -1082,7 +1082,7 @@ summary:focus-visible {
 
 .testimonial-card blockquote {
   margin: 22px 0 28px;
-  color: #1E2330;
+  color: #2B221D;
   font-family: var(--sans);
   font-size: 1rem;
   line-height: 1.55;
@@ -1288,7 +1288,7 @@ summary:focus-visible {
 }
 
 .faq-list details:hover {
-  background: rgba(30, 35, 48, .02);
+  background: rgba(43, 34, 29, .02);
 }
 
 .faq-list summary {
@@ -1350,7 +1350,7 @@ summary:focus-visible {
 
 .faq-list summary:hover span {
   border-color: var(--line);
-  background: rgba(30, 35, 48, .04);
+  background: rgba(43, 34, 29, .04);
 }
 
 .faq-list details[open] summary span {
@@ -1780,7 +1780,7 @@ body.menu-open {
 .mobile-menu-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(30, 35, 48, .55);
+  background: rgba(43, 34, 29, .55);
   opacity: 0;
   transition: opacity .3s ease;
 }
@@ -1794,7 +1794,7 @@ body.menu-open {
   display: flex;
   flex-direction: column;
   background: var(--paper);
-  box-shadow: -24px 0 60px rgba(30, 35, 48, .25);
+  box-shadow: -24px 0 60px rgba(43, 34, 29, .25);
   padding: 24px 30px 34px;
   transform: translateX(100%);
   transition: transform .38s cubic-bezier(.22, .61, .36, 1);
@@ -1831,7 +1831,7 @@ body.menu-open {
 }
 
 .menu-close:hover {
-  background: rgba(30, 35, 48, .05);
+  background: rgba(43, 34, 29, .05);
   transform: rotate(90deg);
 }
 
@@ -2308,7 +2308,7 @@ body.menu-open {
 }
 /* Textos e botões claros sobre os blocos escuros (o eyebrow e o botão usavam a mesma cor do fundo) */
 .about-section .eyebrow-light {
-  /* Coral claro sobre o azul-marinho: contraste ~6:1 (AA). */
+  /* Pêssego sobre o café: contraste ~8,6:1 (AAA). */
   color: var(--pink-light);
 }
 
@@ -2324,21 +2324,21 @@ body.menu-open {
   color: var(--terracotta-deep);
 }
 
-/* Destaques dos títulos no azul: ~5,4:1 sobre o fundo claro.
-   Os textos pequenos (eyebrows) usam o coral fechado --pink (~5,2:1). */
+/* Destaques dos títulos na terracota: ~5,6:1 sobre o fundo claro.
+   Os textos pequenos (eyebrows) usam o vermelho do batom --pink (~6,4:1). */
 .highlight,
 .hero h1 .highlight {
-  color: #2F67AE;
+  color: #9A4A35;
 }
 
-/* Selo "SS" do Sobre no coral claro, com texto escuro. */
+/* Selo "SS" do Sobre no pêssego da luminária, com texto escuro. */
 .signature-card {
   background: var(--coral);
   color: var(--ink);
 }
 
-/* Detalhes em coral: etiquetas (eyebrows) das seções e do cartão do hero.
-   Coral #B8401F sobre o fundo claro: ~5,2:1 (AA); coral claro sobre o azul-marinho: ~6:1 (AA). */
+/* Detalhes no vermelho do batom: etiquetas (eyebrows) das seções e do cartão do hero.
+   Vermelho #A3302A sobre o fundo claro: ~6,4:1 (AA); pêssego sobre o café: ~8,6:1 (AAA). */
 .eyebrow,
 .eyebrow-light,
 .services-section .eyebrow-light,

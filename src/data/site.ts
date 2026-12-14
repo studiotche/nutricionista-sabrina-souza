@@ -4,7 +4,7 @@
 // - Instagram @nutri_sabrinasouza: bio ("Chega de 'segunda eu começo'. O plano que cabe na sua rotina, na correria do dia
 //   a dia e na pizza de sexta").
 // - Página de links (sabrinasouzanutricionista.taplink.ws): "Fundadora da Nutrir Corpo & Mente".
-// - Identidade visual: a foto de perfil dela (arco azul e arco cinza-lilás) e o coral da blusa.
+// - Identidade visual: os tons da foto do hero (nude da parede, terracota, vermelho do batom e café).
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Sabrina+Souza/@-29.6294452,-50.8341516,17z/data=!4m6!3m5!1s0x8c58a4c14272ef5b:0xbaeae4f2fb6fdbd8!8m2!3d-29.6294452!4d-50.8341516!16s%2Fg%2F11rghsy761";
@@ -84,7 +84,7 @@ export const site = {
     "Nota 5,0 em 24 avaliações no Google",
   ],
   alts: {
-    hero: "Nutricionista Sabrina Souza, de blusa coral, sorrindo com a mão no queixo, em uma moldura circular azul",
+    hero: "Nutricionista Sabrina Souza, de blusa branca, sorrindo com a mão no rosto em um ambiente acolhedor",
     about: "Nutricionista Sabrina Souza sorrindo, de blusa coral, com plantas e estante ao fundo",
     consultorio:
       "Consultório da nutricionista Sabrina Souza em Parobé, com mesa branca, notebook, flores, cadeira e balança de bioimpedância",

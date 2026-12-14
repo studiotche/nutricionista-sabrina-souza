@@ -2,7 +2,7 @@
 
 Site institucional estático, responsivo e otimizado para SEO local da **Sabrina Souza**, nutricionista em Parobé/RS e fundadora da Nutrir Corpo & Mente, com dados estruturados (Schema.org) e conversão via WhatsApp.
 
-Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Talia Guimarães, Caroline Piacheski, Beatriz Oliveira, Izabel Campos e Luana Dias), com a paleta da foto de perfil dela: o azul do arco (`#4B86D0`; `#2F67AE` nos botões e destaques, para ter contraste), o cinza-lilás do segundo arco (`#C3C9D6`), o coral da blusa nos detalhes (`#B8401F` nas etiquetas; `#F4B59E` sobre o escuro) e azul-marinho (`#1F3F6C`) nos blocos escuros, sobre um fundo branco-azulado (`#F6F8FB`).
+Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Talia Guimarães, Caroline Piacheski, Beatriz Oliveira, Izabel Campos e Luana Dias), com a paleta da foto do hero: fundos no nude quente da parede (`#FAF4EF` e `#F2E6DC`), terracota (`#9A4A35`) nos botões e destaques, o vermelho do batom (`#A3302A`) nas etiquetas, o pêssego da luminária (`#EFC9A8`) sobre o escuro e o café do cabelo (`#3B2C24`) nos blocos escuros.
 
 ## Stack
 
@@ -21,7 +21,7 @@ Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 
 ## Logo
 
-Não encontramos um logo dela publicado, então foi criado um logo provisório: monograma "SS" dentro de dois arcos (azul e cinza-lilás, como na foto de perfil), "Sabrina Souza" em Cormorant Garamond e "NUTRICIONISTA" em Cinzel. Se ela tiver um logo (ou o da Nutrir Corpo & Mente), vale substituir.
+Não encontramos um logo dela publicado, então foi criado um logo provisório: monograma "SS" dentro de dois arcos (caramelo e nude, nos tons da foto do hero), "Sabrina Souza" em Cormorant Garamond e "NUTRICIONISTA" em Cinzel. Se ela tiver um logo (ou o da Nutrir Corpo & Mente), vale substituir.
 
 ## Imagens que mudam por cliente
 
@@ -29,7 +29,7 @@ Em `public/assets/images/`, todas em WebP:
 
 | Imagem | Arquivo | Tamanho | Origem |
 | --- | --- | --- | --- |
-| Fundo do hero (desktop e celular) | `hero-sabrina-souza.webp` · `hero-mobile-sabrina-souza.webp` | 1920×1000 · 800×850 | Foto de perfil circular (Google) sobre fundo claro |
+| Fundo do hero (desktop e celular) | `hero-sabrina-souza.webp` · `hero-mobile-sabrina-souza.webp` | 1920×1000 · 852×905 (recorte centrado nela, na resolução original) | Foto dela de blusa branca, enviada pelo estúdio |
 | Prévia de link (Open Graph) | `og-sabrina-souza.webp` | 1200×630 | Hero + logo |
 | Sobre a profissional | `sobre-sabrina-souza.webp` | 920×1200 | Foto de perfil circular |
 | Consultório | `consultorio-sabrina-souza.webp` | 1160×760 | Google |
@@ -39,7 +39,6 @@ Em `public/assets/images/`, todas em WebP:
 ## Pendências antes da publicação definitiva
 
 - Confirmar o número do **CRN** (campo `crn`, hoje vazio).
-- Fotos: o site tem só uma foto dela (a de perfil, de 1080 px, usada no hero e no Sobre). Fotos de um ensaio deixariam o site mais completo.
 - Logo oficial e e-mail de contato, se existirem.
 
 ## Desenvolvimento
